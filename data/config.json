@@ -1,0 +1,94 @@
+{
+  "stage": {
+    "width": 1280,
+    "height": 720,
+    "groundLinePct": 70
+  },
+  "timer": {
+    "initialSeconds": 180,
+    "display": "03:00"
+  },
+  "assets": {
+    "background": "assets/optimized/background.jpeg",
+    "crane": "assets/optimized/crane.webp",
+    "electromagnetOff": "assets/optimized/electromagnet_off.png",
+    "electromagnetOn": "assets/optimized/electromagnet_on.png",
+    "operator": "assets/optimized/character.png",
+    "dog": "assets/optimized/dog.png",
+    "onPic": "assets/optimized/on_pic.webp"
+  },
+  "objects": {
+    "crane": {
+      "label": "Crane",
+      "assetKey": "crane",
+      "zIndex": 25,
+      "xPct": 10,
+      "yPct": 8,
+      "wPct": 80,
+      "hPct": 18
+    },
+    "magnet": {
+      "label": "Electromagnet",
+      "assetKey": "electromagnetOff",
+      "zIndex": 25,
+      "xPct": 45,
+      "yPct": 28,
+      "wPct": 10.1,
+      "hPct": 18
+    },
+    "operator": {
+      "label": "Operator",
+      "assetKey": "operator",
+      "zIndex": 20,
+      "xPct": 6,
+      "yPct": 45,
+      "wPct": 13.5,
+      "hPct": 32
+    },
+    "dog": {
+      "label": "Dog",
+      "assetKey": "dog",
+      "zIndex": 20,
+      "animated": "dog-bob",
+      "xPct": 20,
+      "yPct": 34,
+      "wPct": 10.5,
+      "hPct": 14
+    },
+    "onSwitch": {
+      "label": "PRESS ON",
+      "type": "switch",
+      "zIndex": 25,
+      "xPct": 19,
+      "yPct": 62,
+      "wPct": 6.5,
+      "hPct": 10
+    }
+  },
+  "clawGame": {
+    "trolleySpeed": 320,
+    "cableSpeed": 240,
+    "minTrolleyX": 90,
+    "maxTrolleyX": 1140,
+    "minCableLen": 40,
+    "maxCableLen": 390,
+    "pickupRadius": 68,
+    "forcePerAmp": 0.85,
+    "gravity": 900,
+    "floorY": 520,
+    "dropZone": {
+      "x": 1030,
+      "y": 455,
+      "w": 190,
+      "h": 95
+    },
+    "items": [
+      { "id": "bolt", "label": "Iron Bolt", "path": "assets/scrap/iron_bolt.png", "material": "iron", "mass": 1, "magnetic": true, "x": 180, "y": 485, "size": 62 },
+      { "id": "gear", "label": "Steel Gear", "path": "assets/scrap/steel_gear.png", "material": "steel", "mass": 3, "magnetic": true, "x": 380, "y": 480, "size": 68 },
+      { "id": "plate", "label": "Steel Plate", "path": "assets/scrap/steel_plate.png", "material": "steel", "mass": 6, "magnetic": true, "x": 600, "y": 475, "size": 76 },
+      { "id": "can", "label": "Aluminium Can", "path": "assets/scrap/aluminium_can.png", "material": "aluminium", "mass": 0.5, "magnetic": false, "x": 280, "y": 485, "size": 60 },
+      { "id": "pipe", "label": "Copper Pipe", "path": "assets/scrap/copper_pipe.png", "material": "copper", "mass": 1.2, "magnetic": false, "x": 490, "y": 485, "size": 64 },
+      { "id": "plastic", "label": "Plastic Scrap", "path": "assets/scrap/plastic_scrap.png", "material": "plastic", "mass": 0.3, "magnetic": false, "x": 730, "y": 485, "size": 60 }
+    ]
+  }
+}

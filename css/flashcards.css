@@ -1,0 +1,239 @@
+/* Post-Game Flashcards Screen (16:9 Purple Chibi Theme) */
+#flashcards-screen {
+  position: absolute;
+  inset: 0;
+  z-index: 85;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 36px;
+  background: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+
+.fc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.fc-progress-wrap {
+  flex: 1;
+  height: 16px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 3px solid #0f172a;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fc-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #FFD600, #64DD17);
+  transition: width 260ms ease;
+}
+
+.fc-counter {
+  font-size: 18px;
+  font-weight: 900;
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+.fc-section-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #FFD600;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 900;
+  border: 2px solid #111827;
+  white-space: nowrap;
+}
+
+.fc-center {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  min-height: 0;
+}
+
+.fc-card {
+  width: 680px;
+  height: 360px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.fc-card.flipped {
+  transform: rotateY(180deg);
+}
+
+.fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  background: #D32F2F;
+  color: #FFFFFF;
+  border: 5px solid #111827;
+  border-radius: 20px;
+  box-shadow: 6px 6px 0 #111827;
+  padding: 28px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.fc-face-back {
+  transform: rotateY(180deg);
+  background: #66BB6A;
+  color: #111827;
+}
+
+.fc-front-text {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+.fc-back-text {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.fc-hint {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.fc-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.fc-chip {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 2px solid #0284c7;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fc-card {
+    transition: none;
+  }
+  .fc-face {
+    transition: opacity 220ms ease;
+    transform: none !important;
+  }
+  .fc-card.flipped .fc-face-front {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .fc-card:not(.flipped) .fc-face-back {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.fc-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.fc-chibi-cheer {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.fc-nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 10px;
+}
+
+.fc-btn {
+  min-width: 110px;
+  min-height: 56px;
+  padding: 0 22px;
+  font-size: 16px;
+  font-weight: 900;
+  border: 3px solid #0f172a;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 #0f172a;
+  cursor: pointer;
+}
+
+.fc-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.fc-btn-prev {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.fc-btn-flip {
+  background: #FF7A00;
+  color: #FFFFFF;
+}
+
+.fc-btn-flip:hover {
+  background: #F56A00;
+}
+
+.fc-btn-next {
+  background: #FF7A00;
+  color: #FFFFFF;
+}
+
+.fc-btn-next:hover:not(:disabled) {
+  background: #F56A00;
+}
+
+.fc-btn-quiz {
+  background: #FF7A00;
+  color: #FFFFFF;
+}
+
+.fc-btn-quiz:hover {
+  background: #F56A00;
+}
+
+.fc-quiz-stub {
+  position: absolute;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: rgba(15, 23, 42, 0.9);
+  color: #fef08a;
+  font-size: 36px;
+  font-weight: 900;
+}

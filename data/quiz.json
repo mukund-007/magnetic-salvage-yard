@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "difficulty": "WARM-UP",
+    "section": "4.1",
+    "question": "A straight wire carries current above a compass and deflects the needle. What happens the moment you turn the switch OFF?",
+    "hint": "Think about what creates the magnetic field around the wire.",
+    "options": [
+      "The needle swings back to its normal North–South direction.",
+      "The needle stays frozen in the deflected position.",
+      "The needle spins continuously in circles.",
+      "The compass permanently loses its magnetism."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Spot on! No current means no magnetic field from the wire.",
+    "wrongFeedback": {
+      "1": "Wrong: The wire's magnetic field vanishes as soon as current stops, so nothing holds the needle deflected.",
+      "2": "Wrong: Spinning needs a changing push—with the switch OFF, there is zero magnetic force from the wire.",
+      "3": "Wrong: Turning off a wire doesn't demagnetize the compass needle; it still feels Earth's magnetism."
+    },
+    "deepDive": "In Oersted's Activity 4.1, a straight wire only produces a magnetic field while electric current is flowing through it. The instant the circuit opens, that field disappears and Earth's magnetic field pulls the compass needle back to North–South."
+  },
+  {
+    "id": 2,
+    "difficulty": "WARM-UP",
+    "section": "4.1",
+    "question": "A scrapyard electromagnet is turned to maximum current over a pile containing an iron bolt, a copper pipe, an aluminium can, and a plastic bottle. Which item lifts?",
+    "hint": "Being a metal does not automatically mean being magnetic.",
+    "options": [
+      "The iron bolt, copper pipe, and aluminium can.",
+      "Only the iron bolt.",
+      "Only the iron bolt and aluminium can.",
+      "All four items, because the current is at maximum."
+    ],
+    "correctIndex": 1,
+    "correctFeedback": "Correct! Only ferromagnetic materials like iron and steel stick.",
+    "wrongFeedback": {
+      "0": "Wrong: Copper and aluminium are metals, but they are NOT strongly attracted to an electromagnet.",
+      "2": "Wrong: Aluminium is a non-magnetic metal—even at max current, it won't lift.",
+      "3": "Wrong: Plastic is non-magnetic, and max current only boosts force on magnetic materials like iron."
+    },
+    "deepDive": "Ordinary electromagnets strongly attract ferromagnetic materials such as iron and carbon steel. Metals like copper and aluminium conduct electricity well, but they do not get strongly attracted to a lifting electromagnet."
+  },
+  {
+    "id": 3,
+    "difficulty": "APPLIED",
+    "section": "4.1",
+    "question": "Student A wraps 40 turns of insulated wire around a hollow cardboard tube. Student B wraps 40 turns around an iron nail using the same battery. Why does Student B lift far more paper clips?",
+    "hint": "Compare what is sitting inside the coil in both setups.",
+    "options": [
+      "Cardboard blocks electric current from flowing through the wire.",
+      "The iron nail becomes magnetized by the coil and strongly boosts the magnetic field.",
+      "The iron nail adds extra battery voltage to the circuit.",
+      "Cardboard repels iron paper clips."
+    ],
+    "correctIndex": 1,
+    "correctFeedback": "Right! The iron core multiplies the coil's magnetic strength.",
+    "wrongFeedback": {
+      "0": "Wrong: The current flows inside the insulated wire, not through the cardboard—the wire still carries the same current.",
+      "2": "Wrong: An iron nail is not a power source; it cannot increase battery voltage.",
+      "3": "Wrong: Cardboard is non-magnetic and neither attracts nor repels paper clips."
+    },
+    "deepDive": "In Activity 4.3, a hollow coil acts as a weak magnet on its own. Inserting a soft iron core (like an iron nail) concentrates the magnetic field lines and turns the nail into a strong temporary magnet, dramatically increasing lifting power."
+  },
+  {
+    "id": 4,
+    "difficulty": "APPLIED",
+    "section": "4.1",
+    "question": "An electromagnet with 20 wire turns and 1 cell lifts a 2 kg iron block, but fails to lift a 5 kg steel plate. Which change will help it lift the heavier plate?",
+    "hint": "Two things control an electromagnet's strength: coil turns and current.",
+    "options": [
+      "Reverse the positive and negative battery connections.",
+      "Replace the iron core with an aluminium rod.",
+      "Wrap more turns of wire and connect 2 cells to increase current.",
+      "Make the connecting wires much longer."
+    ],
+    "correctIndex": 2,
+    "correctFeedback": "Exactly! More turns and higher current create a stronger magnetic pull.",
+    "wrongFeedback": {
+      "0": "Wrong: Reversing connections only flips the N and S poles—it does not make the magnet stronger.",
+      "1": "Wrong: Aluminium is non-magnetic, so replacing the iron core would make the magnet much weaker.",
+      "3": "Wrong: Longer connecting wires add extra resistance and can actually reduce the current."
+    },
+    "deepDive": "In Activity 4.4, electromagnet strength increases when you increase either the number of coil turns or the electric current (more cells). Both add up to create a stronger magnetic field capable of lifting heavier ferromagnetic loads."
+  },
+  {
+    "id": 5,
+    "difficulty": "TRICKY",
+    "section": "4.1",
+    "question": "You flip the battery connections on a working scrapyard electromagnet so current flows the opposite way. What happens to its poles and its ability to lift iron scrap?",
+    "hint": "Does iron care whether it is touched by a North pole or a South pole?",
+    "options": [
+      "The N and S poles swap, and it now pushes iron scrap away.",
+      "The N and S poles swap, and it still attracts iron scrap normally.",
+      "The poles stay the same, and it lifts twice as much.",
+      "The electromagnet stops working completely."
+    ],
+    "correctIndex": 1,
+    "correctFeedback": "Nice catch! Poles flip, and unmagnetized iron sticks to BOTH poles.",
+    "wrongFeedback": {
+      "0": "Wrong: Iron scrap is not a permanent magnet—it is attracted to both North and South poles, never pushed away.",
+      "2": "Wrong: Reversing current always reverses the magnetic poles, and it does not double the current.",
+      "3": "Wrong: Current is still flowing through the coil, just in the reverse direction, so the magnet still works."
+    },
+    "deepDive": "Reversing the current direction reverses the electromagnet's polarity (North becomes South and vice versa). However, unmagnetized iron and steel are attracted equally to either pole, so the crane still lifts scrap just fine."
+  },
+  {
+    "id": 6,
+    "difficulty": "TRICKY",
+    "section": "4.1",
+    "question": "You bring the North pole of a bar magnet near End X of a powered electromagnet, and they REPEL. Next, you reverse the battery connections. What happens when you bring the bar magnet's North pole near End X again?",
+    "hint": "First figure out what pole End X was when it repelled North. Then flip it.",
+    "options": [
+      "They now ATTRACT each other.",
+      "They repel each other even harder.",
+      "Nothing happens at all.",
+      "The bar magnet's North pole turns into a South pole."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Sharp thinking! End X flipped from North to South, so now it attracts North.",
+    "wrongFeedback": {
+      "1": "Wrong: Repulsion meant End X was North. Reversing the battery flips End X to South, which attracts North instead.",
+      "2": "Wrong: The electromagnet is still powered on—only its poles swapped.",
+      "3": "Wrong: Reversing the battery only changes the electromagnet's poles, not the permanent bar magnet."
+    },
+    "deepDive": "Like poles repel, so End X must have been a North pole initially. Reversing the battery reverses the current and flips End X into a South pole. Opposite poles (North and South) attract."
+  },
+  {
+    "id": 7,
+    "difficulty": "APPLIED",
+    "section": "4.2",
+    "question": "Why do electric irons and room heaters use nichrome wire for their heating element instead of thick copper wire?",
+    "hint": "Think about how electrical resistance turns electricity into heat.",
+    "options": [
+      "Nichrome has zero resistance, so electricity moves faster.",
+      "Nichrome has high resistance, converting much more electrical energy into heat.",
+      "Copper cannot conduct electric current.",
+      "Nichrome is a permanent magnet that pulls heat from the air."
+    ],
+    "correctIndex": 1,
+    "correctFeedback": "Correct! High resistance opposes current and generates strong heat.",
+    "wrongFeedback": {
+      "0": "Wrong: Zero resistance would produce almost no heat—heating elements need HIGH resistance.",
+      "2": "Wrong: Copper is actually one of the best electrical conductors, which is why it's used for connecting wires.",
+      "3": "Wrong: Heating elements work by electrical resistance, not magnetism."
+    },
+    "deepDive": "In Activity 4.5, nichrome strongly opposes (resists) the flow of current, converting electrical energy into heat without melting easily. Copper has very low resistance, so it stays relatively cool while carrying current to the appliance."
+  },
+  {
+    "id": 8,
+    "difficulty": "APPLIED",
+    "section": "4.2",
+    "question": "Plugging a room heater, electric kettle, and electric iron into one extension socket makes the plug overheat and melt. What is the direct cause?",
+    "hint": "All three appliances pull large amounts of current through the same wire.",
+    "options": [
+      "Excessive total current flows through the wire, producing dangerous heat.",
+      "The appliances run out of chemical paste inside the socket.",
+      "The magnetic field from the wires melts the plastic.",
+      "Electricity starts flowing backward into the power station."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Right! Overloading pushes too much current through one wire, causing overheating.",
+    "wrongFeedback": {
+      "1": "Wrong: Wall sockets don't use chemical paste—that's inside dry cell batteries.",
+      "2": "Wrong: Magnetic fields don't melt plastic; excessive heat from high current does.",
+      "3": "Wrong: The danger is too much current flowing into the appliances, not electricity reversing."
+    },
+    "deepDive": "Heating appliances draw heavy current. Running several on one socket forces excessive combined current through the extension cord and plug. Because heat rises sharply with current, the wires overheat, melting insulation and risking electrical fires."
+  },
+  {
+    "id": 9,
+    "difficulty": "HARD",
+    "section": "4.3",
+    "question": "A student pushes two identical COPPER strips into a juicy lemon and connects a working LED, but it stays completely dark. What is the key mistake?",
+    "hint": "A Voltaic cell needs a chemical difference between its two metal strips.",
+    "options": [
+      "Lemon juice cannot conduct electricity.",
+      "A cell needs two DIFFERENT metals (like zinc and copper) as electrodes.",
+      "Copper is an insulator and stops the circuit.",
+      "LEDs only work with dry cells, never fruit cells."
+    ],
+    "correctIndex": 1,
+    "correctFeedback": "Nailed it! Two identical metals won't create the chemical push needed for current.",
+    "wrongFeedback": {
+      "0": "Wrong: Lemon juice is a weak acid and works well as an electrolyte (conducting liquid).",
+      "2": "Wrong: Copper is an excellent conductor—the problem is using the SAME metal for both electrodes.",
+      "3": "Wrong: A lemon cell with two different metals (like copper and zinc) can light up an LED in Activity 4.6."
+    },
+    "deepDive": "A Voltaic or fruit cell generates electricity through chemical reactions between two dissimilar metal electrodes dipped in an electrolyte. If both strips are identical copper, both react the same way, creating zero voltage difference and no current."
+  },
+  {
+    "id": 10,
+    "difficulty": "BOSS",
+    "section": "4.1-4.3",
+    "question": "You are designing a portable electric bell for a remote camp. It must have a strong electromagnet, avoid overheating, and not waste single-use batteries every week. Which design is best?",
+    "hint": "Combine the best core, safe insulated coil, and reusable power source.",
+    "options": [
+      "Many turns of insulated wire on an iron core, powered by a rechargeable battery with safe current limits.",
+      "A hollow plastic tube wrapped in nichrome wire, powered by single-use dry cells.",
+      "An aluminium core with two identical copper strips dipped in lemon juice.",
+      "Bare uninsulated wire on a wooden stick pushed above its safe current limit."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Master builder! Iron core + insulated coil + rechargeable battery + safe current.",
+    "wrongFeedback": {
+      "1": "Wrong: Plastic gives a weak field, nichrome wastes energy as heat, and single-use dry cells create waste.",
+      "2": "Wrong: Aluminium isn't magnetic, and two identical copper strips produce zero electricity.",
+      "3": "Wrong: Wood isn't magnetic, bare wire short-circuits, and exceeding safe current causes overheating."
+    },
+    "deepDive": "This combines all three sections of Chapter 4: (4.1) many insulated turns around an iron core maximize magnetic strength, (4.2) staying within safe current limits avoids dangerous heating, and (4.3) a rechargeable battery saves money and cuts e-waste."
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "chibiAssets": {
+    "operator_neutral": "assets/chibi/operator_neutral.png",
+    "operator_explain": "assets/chibi/operator_explain.png",
+    "operator_proud": "assets/chibi/operator_proud.png",
+    "dog_confused": "assets/chibi/dog_confused.png",
+    "dog_wow": "assets/chibi/dog_wow.png",
+    "dog_proud": "assets/chibi/dog_proud.png"
+  },
+  "scenes": {
+    "scene1": [
+      {
+        "speaker": "dog",
+        "text": "WHOA! How are we going to move all this metal?"
+      },
+      {
+        "speaker": "operator",
+        "text": "With a little electricity and a little science!"
+      }
+    ],
+    "scene2": {
+      "prompt": "Tap the ON switch to power the electromagnet!"
+    },
+    "scene3": [
+      {
+        "speaker": "dog",
+        "text": "WHAT?!",
+        "shake": true
+      }
+    ],
+    "scene4": [
+      {
+        "speaker": "dog",
+        "text": "How can electricity pull metal?"
+      },
+      {
+        "speaker": "operator",
+        "text": "Let me show you!"
+      }
+    ],
+    "scene5": {
+      "steps": [
+        {
+          "title": "1. Current Creates Magnetism",
+          "caption": "Electric current flowing through a wire creates a magnetic field that deflects a compass needle!",
+          "operatorPose": "operator_explain",
+          "dogPose": "dog_confused",
+          "mark": "question"
+        },
+        {
+          "title": "2. Coiling Focuses the Field",
+          "caption": "Winding the wire into a coil stacks the magnetic fields together, making it much stronger!",
+          "operatorPose": "operator_explain",
+          "dogPose": "dog_wow",
+          "mark": "sweat"
+        },
+        {
+          "title": "3. Iron Core = Electromagnet!",
+          "caption": "Adding an iron core creates a powerful electromagnet with closed N-to-S magnetic field loops!",
+          "operatorPose": "operator_proud",
+          "dogPose": "dog_proud",
+          "mark": "sparkles"
+        }
+      ],
+      "nextLabel": "NEXT",
+      "finishLabel": "BACK TO YARD",
+      "skipLabel": "SKIP"
+    }
+  }
+}

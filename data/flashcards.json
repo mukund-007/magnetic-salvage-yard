@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "section": "4.1 Magnetic Effect",
+    "front": "What happens to a compass near a current-carrying wire?",
+    "back": "The needle deflects! Turn the switch OFF and it returns to North–South.",
+    "keywords": ["Magnetic field", "Deflection"]
+  },
+  {
+    "id": 2,
+    "section": "4.1 Magnetic Effect",
+    "front": "What did Hans Christian Oersted discover in 1820?",
+    "back": "Electricity and magnetism are linked—electric current creates a magnetic field around a wire.",
+    "keywords": ["Oersted", "1820"]
+  },
+  {
+    "id": 3,
+    "section": "4.1 Magnetic Effect",
+    "front": "How do you make a simple electromagnet?",
+    "back": "Wrap insulated wire around an iron nail and connect a cell. It becomes a temporary magnet.",
+    "keywords": ["Coil", "Temporary magnet"]
+  },
+  {
+    "id": 4,
+    "section": "4.1 Magnetic Effect",
+    "front": "Why put an iron nail inside the wire coil?",
+    "back": "A hollow coil is weak. An iron core makes the magnetic field much stronger.",
+    "keywords": ["Iron core", "Strength"]
+  },
+  {
+    "id": 5,
+    "section": "4.1 Magnetic Effect",
+    "front": "How do you make an electromagnet stronger—or flip its poles?",
+    "back": "Stronger: more turns or more current. Flip poles: reverse the battery connections.",
+    "keywords": ["Turns", "Current", "Polarity"]
+  },
+  {
+    "id": 6,
+    "section": "4.1 Magnetic Effect",
+    "front": "Where are electromagnets used in real life?",
+    "back": "Scrapyard cranes (ON to lift, OFF to drop), electric bells, motors, fans, and loudspeakers.",
+    "keywords": ["Cranes", "Bells", "Motors"]
+  },
+  {
+    "id": 7,
+    "section": "4.2 Heating Effect",
+    "front": "Why does a nichrome wire get hot when current flows?",
+    "back": "High resistance opposes the current and converts electrical energy into heat.",
+    "keywords": ["Resistance", "Nichrome"]
+  },
+  {
+    "id": 8,
+    "section": "4.2 Heating Effect",
+    "front": "Where are heating elements used, and what's the danger?",
+    "back": "Heaters, irons, kettles, and hair dryers. Too much current overheats wires and can cause fires.",
+    "keywords": ["Heating element", "Safety"]
+  },
+  {
+    "id": 9,
+    "section": "4.3 Cells & Batteries",
+    "front": "How does a Voltaic or lemon cell make electricity?",
+    "back": "Chemical reactions between two different metal strips (electrodes) in a conducting liquid (electrolyte).",
+    "keywords": ["Electrodes", "Electrolyte"]
+  },
+  {
+    "id": 10,
+    "section": "4.3 Cells & Batteries",
+    "front": "Dry cells vs. rechargeable batteries: what's the difference?",
+    "back": "Dry cells use moist paste (zinc –, carbon +) and run out. Rechargeable batteries (like Li-ion) can be reused.",
+    "keywords": ["Dry cell", "Rechargeable"]
+  }
+]

@@ -1,0 +1,346 @@
+/* Chibi Claw-Machine Game (window.startGame) */
+#claw-game {
+  position: absolute;
+  inset: 0;
+  z-index: 68;
+  background: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%);
+  overflow: hidden;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+
+.claw-hud-top {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.claw-portraits {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.claw-portrait-box {
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 3px solid #f8fafc;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.claw-portrait-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.claw-speech {
+  max-width: 380px;
+  padding: 10px 14px;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 800;
+  border: 3px solid #0f172a;
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 #0f172a;
+}
+
+.claw-speech:empty {
+  display: none;
+}
+
+.claw-score-badge {
+  padding: 10px 18px;
+  background: #fbbf24;
+  color: #0f172a;
+  font-size: 20px;
+  font-weight: 900;
+  border: 3px solid #0f172a;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 #0f172a;
+}
+
+/* Metallic Top Rail */
+.claw-rail {
+  position: absolute;
+  top: 88px;
+  left: 48px;
+  right: 48px;
+  height: 18px;
+  background: linear-gradient(180deg, #e2e8f0 0%, #64748b 55%, #334155 100%);
+  border: 3px solid #0f172a;
+  border-radius: 8px;
+  z-index: 15;
+}
+
+.claw-trolley {
+  position: absolute;
+  top: 78px;
+  width: 64px;
+  height: 38px;
+  margin-left: -32px;
+  background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%);
+  border: 3px solid #0f172a;
+  border-radius: 8px;
+  z-index: 20;
+}
+
+.claw-cable {
+  position: absolute;
+  top: 114px;
+  width: 6px;
+  margin-left: -3px;
+  background: #cbd5e1;
+  border-left: 1px solid #0f172a;
+  border-right: 1px solid #0f172a;
+  z-index: 18;
+}
+
+.claw-magnet {
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  margin-left: -42px;
+  z-index: 22;
+}
+
+.claw-magnet img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.claw-poles {
+  position: absolute;
+  top: 50%;
+  left: -18px;
+  right: -18px;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  font-size: 16px;
+  font-weight: 900;
+  pointer-events: none;
+}
+
+.claw-pole-n {
+  color: #ef4444;
+  text-shadow: 1px 1px 0 #0f172a;
+}
+
+.claw-pole-s {
+  color: #38bdf8;
+  text-shadow: 1px 1px 0 #0f172a;
+}
+
+/* Floor & Drop Zone */
+.claw-floor {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 520px;
+  bottom: 120px;
+  background: linear-gradient(180deg, #475569 0%, #1e293b 100%);
+  border-top: 4px solid #94a3b8;
+  z-index: 5;
+}
+
+.claw-drop-zone {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(34, 197, 94, 0.22);
+  border: 4px dashed #4ade80;
+  border-radius: 14px;
+  color: #bbf7d0;
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  z-index: 8;
+}
+
+.claw-scrap-item {
+  position: absolute;
+  z-index: 12;
+  pointer-events: none;
+}
+
+.claw-scrap-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.claw-scrap-item.wiggle {
+  animation: scrapWiggle 260ms ease-in-out 2;
+}
+
+@keyframes scrapWiggle {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px) rotate(-5deg); }
+  75% { transform: translateX(6px) rotate(5deg); }
+}
+
+/* Bottom Controls Bar */
+.claw-controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 120px;
+  background: #0f172a;
+  border-top: 4px solid #334155;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 24px;
+  z-index: 35;
+}
+
+.claw-btn-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.claw-btn {
+  min-width: 64px;
+  min-height: 64px;
+  padding: 0 16px;
+  font-size: 15px;
+  font-weight: 900;
+  color: #0f172a;
+  background: #e2e8f0;
+  border: 3px solid #020617;
+  border-radius: 12px;
+  box-shadow: 0 4px 0 #020617;
+  cursor: pointer;
+}
+
+.claw-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #020617;
+}
+
+.claw-btn-power {
+  background: #facc15;
+}
+
+.claw-btn-power.on {
+  background: #22c55e;
+  color: #052e16;
+}
+
+.claw-btn-power.pulse-drop {
+  animation: powerDropPulse 0.9s ease-in-out infinite;
+}
+
+@keyframes powerDropPulse {
+  0%, 100% { box-shadow: 0 0 0 2px #fde047, 0 4px 0 #020617; }
+  50% { box-shadow: 0 0 0 9px rgba(250, 204, 21, 0.55), 0 4px 0 #020617; }
+}
+
+.claw-drop-zone.pop {
+  background: rgba(74, 222, 128, 0.5);
+  transform: scale(1.04);
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.claw-btn-reverse {
+  background: #38bdf8;
+}
+
+.claw-slider-wrap {
+  flex: 1;
+  max-width: 340px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #f8fafc;
+  font-weight: 900;
+}
+
+.claw-slider {
+  flex: 1;
+  height: 14px;
+  appearance: none;
+  background: #334155;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.claw-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f59e0b;
+  border: 4px solid #020617;
+  cursor: pointer;
+}
+
+.claw-slider::-moz-range-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f59e0b;
+  border: 4px solid #020617;
+  cursor: pointer;
+}
+
+.claw-amps {
+  min-width: 54px;
+  font-size: 20px;
+  color: #fde047;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Win Overlay */
+.claw-win-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  background: rgba(15, 23, 42, 0.82);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.claw-win-title {
+  margin: 0;
+  font-size: 54px;
+  font-weight: 900;
+  color: #fde047;
+  text-shadow: 4px 4px 0 #0f172a;
+}
+
+.claw-replay-btn {
+  min-width: 160px;
+  min-height: 60px;
+  padding: 12px 28px;
+  font-size: 20px;
+  font-weight: 900;
+  background: #22c55e;
+  color: #052e16;
+  border: 4px solid #0f172a;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 #0f172a;
+  cursor: pointer;
+}

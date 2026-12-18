@@ -1,0 +1,212 @@
+/* Chibi Exposition Scene (called by window.startChibi) */
+#chibi-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 65;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 32px;
+  background: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%);
+  color: #f8fafc;
+}
+
+.chibi-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chibi-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #fef08a;
+  text-shadow: 2px 2px 0 #1e1b4b;
+}
+
+.chibi-skip-btn {
+  min-width: 72px;
+  min-height: 48px;
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: 900;
+  color: #1e1b4b;
+  background: #e2e8f0;
+  border: 3px solid #0f172a;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 #0f172a;
+  cursor: pointer;
+}
+
+.chibi-main-row {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 0;
+}
+
+.chibi-char-col {
+  position: relative;
+  width: 220px;
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.chibi-char-col img {
+  max-width: 100%;
+  max-height: 290px;
+  object-fit: contain;
+}
+
+.chibi-dialogue-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 10px 12px;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.25;
+  border: 3px solid #0f172a;
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 #0f172a;
+  text-align: center;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chibi-dialogue-box:empty {
+  display: none;
+}
+
+.chibi-board-card {
+  flex: 1;
+  max-width: 720px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 5px solid #1e293b;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chibi-wb-svg {
+  width: 100%;
+  height: 260px;
+  display: block;
+}
+
+.chibi-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 6px;
+  border-top: 2px solid #e2e8f0;
+}
+
+.chibi-slider-group {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chibi-slider-label {
+  font-size: 15px;
+  font-weight: 900;
+  color: #1e293b;
+  white-space: nowrap;
+}
+
+.chibi-current-slider {
+  flex: 1;
+  height: 14px;
+  appearance: none;
+  background: #cbd5e1;
+  border-radius: 999px;
+  outline: none;
+  cursor: pointer;
+}
+
+.chibi-current-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f59e0b;
+  border: 4px solid #0f172a;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+}
+
+.chibi-current-slider::-moz-range-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f59e0b;
+  border: 4px solid #0f172a;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+}
+
+.chibi-amps-readout {
+  min-width: 58px;
+  font-size: 20px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  color: #b45309;
+  text-align: right;
+}
+
+.chibi-btn {
+  min-width: 120px;
+  min-height: 48px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 900;
+  border: 3px solid #0f172a;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 #0f172a;
+  cursor: pointer;
+}
+
+.chibi-btn-reverse {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.chibi-btn-play {
+  background: #FF7A00;
+  color: #FFFFFF;
+}
+
+.chibi-btn-play:hover:not(:disabled) {
+  background: #F56A00;
+}
+
+.chibi-btn-play:disabled {
+  background: #CBD5E1;
+  color: #475569;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.paperclip {
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
