@@ -1,0 +1,160 @@
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "msy_progress_v1";
+
+  window.getLevelProgress = function () {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch {
+      return {};
+    }
+  };
+
+  window.saveLevelStars = function (levelId, stars) {
+    try {
+      const progress = window.getLevelProgress();
+      const prev = Number(progress[levelId] || 0);
+      progress[levelId] = Math.max(prev, Math.min(3, Number(stars) || 0));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    } catch {
+      // Ignore storage errors
+    }
+  };
+
+  function getIslandSvg(unlocked) {
+    const topFill = unlocked ? "#4ade80" : "#94a3b8";
+    const rockMain = unlocked ? "#d97706" : "#64748b";
+    const rockDark = unlocked ? "#92400e" : "#475569";
+    return `
+      <svg class="map-island-svg" viewBox="0 0 250 145" aria-hidden="true">
+        <polygon points="25,60 225,60 190,132 125,142 60,128" fill="${rockMain}" stroke="#111827" stroke-width="4" stroke-linejoin="round"/>
+        <polygon points="125,142 190,132 225,60 140,60" fill="${rockDark}" stroke="#111827" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="125" cy="56" rx="108" ry="26" fill="${topFill}" stroke="#111827" stroke-width="4"/>
+      </svg>
+    `;
+  }
+
+  function getPadlockSvg() {
+    return `
+      <svg class="map-padlock" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M15 21 V15 A9 9 0 0 1 33 15 V21" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+        <rect x="10" y="21" width="28" height="22" rx="5" fill="#FFD600" stroke="#111827" stroke-width="3.5"/>
+        <circle cx="24" cy="31" r="3" fill="#111827"/>
+      </svg>
+    `;
+  }
+
+  window.showLevelMap = async function () {
+    const stage = document.getElementById("stage");
+    if (!stage) return;
+
+    const world = document.getElementById("world");
+    const speech = document.getElementById("speech-layer");
+    if (world) world.style.display = "none";
+    if (speech) speech.style.display = "none";
+
+    const existing = document.getElementById("level-map-screen");
+    if (existing) existing.remove();
+
+    const res = await fetch("data/levels.json");
+    const levels = await res.json();
+    const progress = window.getLevelProgress();
+    const totalStars = levels.reduce((sum, lvl) => sum + Number(progress[lvl.id] || 0), 0);
+
+    const positions = [
+      { left: 160, top: 340 },
+      { left: 500, top: 325 },
+      { left: 840, top: 340 }
+    ];
+
+    const root = document.createElement("div");
+    root.id = "level-map-screen";
+    root.innerHTML = `
+      <div class="map-bg"></div>
+      <div class="map-hud">
+        <div class="map-banner">CHAPTER 4: ELECTRICITY</div>
+        <div class="map-stars-total">★ ${totalStars} / 9</div>
+      </div>
+      <div class="map-portal-wrap">
+        <div class="map-portal-shadow"></div>
+        <img class="map-portal-gif" src="assets/portal.gif" alt="" aria-hidden="true" />
+      </div>
+    `;
+
+    let activeTooltip = null;
+    function closeTooltip() {
+      if (activeTooltip) {
+        activeTooltip.remove();
+        activeTooltip = null;
+      }
+    }
+
+    root.addEventListener("click", (e) => {
+      if (activeTooltip && !activeTooltip.contains(e.target) && !e.target.closest(".map-island")) {
+        closeTooltip();
+      }
+    });
+
+    levels.forEach((lvl, idx) => {
+      const pos = positions[idx] || positions[0];
+      const unlocked = lvl.status === "unlocked";
+      const earned = Number(progress[lvl.id] || 0);
+
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `map-island ${unlocked ? "unlocked" : "locked"}`;
+      btn.style.left = `${pos.left}px`;
+      btn.style.top = `${pos.top}px`;
+
+      const starsHtml = [1, 2, 3]
+        .map((n) => `<span class="map-star ${n <= earned ? "earned" : ""}">★</span>`)
+        .join("");
+
+      btn.innerHTML = `
+        <img class="map-island-img" src="assets/optimized/floating_island.png" alt="${lvl.title}" />
+        <span class="map-island-badge">${lvl.number}</span>
+        ${unlocked ? `<div class="map-avatar-pin"><img src="assets/chibi/operator_proud.png" alt="Operator" /></div><span class="map-play-ribbon">PLAY</span>` : getPadlockSvg()}
+        <span class="map-island-title">${lvl.title}</span>
+        <div class="map-stars-row">${starsHtml}</div>
+      `;
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        closeTooltip();
+        if (unlocked) {
+          root.style.display = "none";
+          root.remove();
+          if (world) world.style.display = "";
+          if (speech) speech.style.display = "";
+          if (typeof window.startIntroFlow === "function") {
+            window.startIntroFlow();
+          }
+        } else {
+          btn.classList.remove("shake");
+          void btn.offsetWidth;
+          btn.classList.add("shake");
+
+          const tip = document.createElement("div");
+          tip.className = "map-tooltip";
+          tip.style.left = `${Math.min(950, pos.left)}px`;
+          tip.style.top = `${Math.max(85, pos.top - 125)}px`;
+          tip.innerHTML = `
+            <span class="map-tooltip-tag">LOCKED — COMING SOON!</span>
+            <h3 class="map-tooltip-title">${lvl.title}</h3>
+            <p class="map-tooltip-teaser">${lvl.teaser || ""}</p>
+            <button type="button" class="map-tooltip-ok">OK</button>
+          `;
+          tip.querySelector(".map-tooltip-ok").addEventListener("click", closeTooltip);
+          root.appendChild(tip);
+          activeTooltip = tip;
+        }
+      });
+
+      root.appendChild(btn);
+    });
+
+    stage.appendChild(root);
+  };
+})();

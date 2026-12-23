@@ -34,7 +34,7 @@
     const world = document.getElementById("world");
     if (!world) return;
     if (shot === "close") {
-      world.style.transform = "translate(-30px, -160px) scale(1.35)";
+      world.style.transform = "translate(-224px, -140px) scale(1.35)";
     } else {
       world.style.transform = "translate(0px, 0px) scale(1)";
     }
@@ -190,8 +190,11 @@
 
     const dlg = window.SalvageDialogue;
     const operatorEl = document.querySelector('.scene-object[data-key="operator"]');
+    const switchWrap = document.querySelector('.scene-object[data-key="onSwitch"]');
     const switchBtn = document.getElementById("on-switch-btn");
     const switchLight = document.getElementById("on-switch-light");
+
+    if (switchWrap) switchWrap.style.display = "none";
 
     setCamera("close");
     await wait(700);
@@ -199,10 +202,11 @@
     await wait(650);
 
     for (const line of story.scenes.scene1) {
-      const pos = line.speaker === "dog" ? { xPct: 24, yPct: 20 } : { xPct: 10, yPct: 30 };
+      const pos = line.speaker === "dog" ? { xPct: 52, yPct: 18 } : { xPct: 38, yPct: 22 };
       await dlg.showBubble({ text: line.text, xPct: pos.xPct, yPct: pos.yPct });
     }
 
+    if (switchWrap) switchWrap.style.display = "";
     if (operatorEl) operatorEl.classList.add("leaning");
     if (switchBtn) {
       switchBtn.classList.add("pulse-target");
@@ -326,7 +330,14 @@
     if (window.SalvagePhysics) window.SalvagePhysics.init();
     if (window.SalvageDialogue) window.SalvageDialogue.init();
 
-    runIntroFlow();
+    window.startIntroFlow = runIntroFlow;
+    if (!isEditMode && typeof window.showLevelMap === "function") {
+      const world = document.getElementById("world");
+      const speech = document.getElementById("speech-layer");
+      if (world) world.style.display = "none";
+      if (speech) speech.style.display = "none";
+      window.showLevelMap();
+    }
   }
 
   window.addEventListener("DOMContentLoaded", init);

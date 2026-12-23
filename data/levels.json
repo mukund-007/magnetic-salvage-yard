@@ -1,0 +1,29 @@
+[
+  {
+    "id": "lvl1",
+    "number": 1,
+    "title": "Magnetic Effect",
+    "subtitle": "Scrapyard Electromagnets & Oersted",
+    "status": "unlocked",
+    "themeColor": "#FF7A00",
+    "icon": "magnet"
+  },
+  {
+    "id": "lvl2",
+    "number": 2,
+    "title": "Heating Effect",
+    "subtitle": "Nichrome Coils, Resistance & Safety",
+    "status": "locked",
+    "teaser": "Coming Soon! Build a safe heating element without blowing the fuse.",
+    "icon": "flame"
+  },
+  {
+    "id": "lvl3",
+    "number": 3,
+    "title": "Cells & Batteries",
+    "subtitle": "Lemon Cells, Dry Cells & Rechargeable Power",
+    "status": "locked",
+    "teaser": "Coming Soon! Wire fruit cells and power up the camp.",
+    "icon": "battery"
+  }
+]

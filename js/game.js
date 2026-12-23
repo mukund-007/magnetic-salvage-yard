@@ -186,6 +186,9 @@
       cancelAnimationFrame(rafId);
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("keyup", onKeyUp);
+      if (typeof window.saveLevelStars === "function") {
+        window.saveLevelStars("lvl1", 1);
+      }
 
       const win = document.createElement("div");
       win.className = "claw-win-overlay";
@@ -194,6 +197,7 @@
         <div class="claw-btn-group">
           <button type="button" class="claw-replay-btn" id="claw-review-btn">REVIEW FLASHCARDS</button>
           <button type="button" class="claw-btn" id="claw-replay-btn">REPLAY</button>
+          <button type="button" class="claw-btn" id="claw-map-btn">LEVEL MAP</button>
         </div>
       `;
       root.appendChild(win);
@@ -204,6 +208,12 @@
       });
       win.querySelector("#claw-replay-btn").addEventListener("click", () => {
         window.startGame();
+      });
+      win.querySelector("#claw-map-btn").addEventListener("click", () => {
+        root.remove();
+        if (typeof window.showLevelMap === "function") {
+          window.showLevelMap();
+        }
       });
     }
 

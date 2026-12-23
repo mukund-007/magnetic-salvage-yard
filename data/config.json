@@ -40,27 +40,27 @@
       "label": "Operator",
       "assetKey": "operator",
       "zIndex": 20,
-      "xPct": 6,
-      "yPct": 45,
-      "wPct": 13.5,
-      "hPct": 32
+      "xPct": 43,
+      "yPct": 43,
+      "wPct": 14.8,
+      "hPct": 35
     },
     "dog": {
       "label": "Dog",
       "assetKey": "dog",
       "zIndex": 20,
       "animated": "dog-bob",
-      "xPct": 20,
-      "yPct": 34,
-      "wPct": 10.5,
-      "hPct": 14
+      "xPct": 55,
+      "yPct": 40,
+      "wPct": 12.8,
+      "hPct": 17
     },
     "onSwitch": {
       "label": "PRESS ON",
       "type": "switch",
       "zIndex": 25,
-      "xPct": 19,
-      "yPct": 62,
+      "xPct": 91,
+      "yPct": 84,
       "wPct": 6.5,
       "hPct": 10
     }

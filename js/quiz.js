@@ -32,7 +32,11 @@
 
     function renderSummary() {
       window.removeEventListener("keydown", onKeyDown);
-      const stars = score >= 9 ? "★★★" : score >= 6 ? "★★☆" : "★☆☆";
+      const earnedStars = score >= 8 ? 3 : score >= 5 ? 2 : score >= 1 ? 1 : 0;
+      if (typeof window.saveLevelStars === "function") {
+        window.saveLevelStars("lvl1", earnedStars);
+      }
+      const stars = earnedStars === 3 ? "★★★" : earnedStars === 2 ? "★★☆" : earnedStars === 1 ? "★☆☆" : "☆☆☆";
       const missedList = missedSections.size > 0
         ? `Topics to review: ${Array.from(missedSections).join(", ")}`
         : "Perfect! You mastered every section!";
@@ -47,6 +51,7 @@
             <button type="button" class="qz-sum-btn" style="background:#fbbf24;color:#0f172a;" id="qz-retry-btn">RETRY QUIZ</button>
             <button type="button" class="qz-sum-btn" style="background:#38bdf8;color:#0f172a;" id="qz-review-btn">REVIEW FLASHCARDS</button>
             <button type="button" class="qz-sum-btn" style="background:#22c55e;color:#052e16;" id="qz-replay-btn">REPLAY GAME</button>
+            <button type="button" class="qz-sum-btn" style="background:#FF7A00;color:#FFFFFF;" id="qz-map-btn">LEVEL MAP</button>
           </div>
         </div>
       `;
@@ -54,6 +59,7 @@
       root.querySelector("#qz-retry-btn").addEventListener("click", () => window.startQuiz());
       root.querySelector("#qz-review-btn").addEventListener("click", () => cleanupAndExit(window.startReview));
       root.querySelector("#qz-replay-btn").addEventListener("click", () => cleanupAndExit(window.startGame));
+      root.querySelector("#qz-map-btn").addEventListener("click", () => cleanupAndExit(window.showLevelMap));
     }
 
     function renderQuestion() {
