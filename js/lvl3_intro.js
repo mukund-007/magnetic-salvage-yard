@@ -43,21 +43,21 @@
 
     const bgImg = document.createElement("img");
     bgImg.className = "lvl3-bg";
-    bgImg.src = "assets/camp_bg.jpg";
+    bgImg.src = "assets/camp_bg.webp";
     bgImg.alt = "Camp background";
     bgImg.onerror = () => bgImg.replaceWith(createCampFallbackSvg());
 
     const opWrap = document.createElement("div");
     opWrap.className = "lvl3-wrap-op";
     const opImg = document.createElement("img");
-    opImg.src = "assets/optimized/character.png";
+    opImg.src = "assets/optimized/character.webp";
     opImg.alt = "Operator";
     opWrap.appendChild(opImg);
 
     const dogWrap = document.createElement("div");
     dogWrap.className = "lvl3-wrap-dog";
     const dogImg = document.createElement("img");
-    dogImg.src = "assets/optimized/dog.png";
+    dogImg.src = "assets/optimized/dog.webp";
     dogImg.alt = "Dog";
     dogWrap.appendChild(dogImg);
 
@@ -112,7 +112,7 @@
         overlay.id = "lvl3-meter-overlay";
 
         const mImg = document.createElement("img");
-        mImg.src = "assets/battery_pic.jpg";
+        mImg.src = "assets/battery_pic.webp";
         mImg.alt = "DC Multimeter";
         mImg.onerror = () => mImg.replaceWith(createMultimeterFallbackSvg());
 

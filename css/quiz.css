@@ -402,7 +402,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: url("../assets/workshop_bg.png") center / cover no-repeat;
+  background: url("../assets/workshop_bg.webp") center / cover no-repeat;
   filter: brightness(0.55) blur(1.5px);
   transform: scale(1.02);
   z-index: 0;
@@ -416,7 +416,7 @@
 
 #quiz-screen.lvl2-theme .qz-main {
   position: relative;
-  background: url("../assets/2nd_image.png") center / 100% 100% no-repeat;
+  background: url("../assets/2nd_image.webp") center / 100% 100% no-repeat;
   border: 4px solid #111827;
   border-radius: 18px;
   box-shadow: 6px 6px 0 #111827;
@@ -461,7 +461,7 @@
 
 #quiz-screen:not(.lvl2-theme) .qz-main {
   position: relative;
-  background: url("../assets/2nd_image.png") center / 100% 100% no-repeat;
+  background: url("../assets/2nd_image.webp") center / 100% 100% no-repeat;
   border: 4px solid #111827;
   border-radius: 18px;
   box-shadow: 6px 6px 0 #111827;

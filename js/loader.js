@@ -35,7 +35,29 @@
     }
   }
 
-  window.showLoadingScreen = function (onDone) {
+  window.preloadImages = function (urls) {
+    if (!Array.isArray(urls) || urls.length === 0) return Promise.resolve();
+    const tasks = urls.map((url) => new Promise((resolve) => {
+      const img = new Image();
+      const timer = setTimeout(resolve, 2500);
+      img.onload = () => {
+        if (typeof img.decode === "function") {
+          img.decode().catch(() => {}).finally(() => { clearTimeout(timer); resolve(); });
+        } else {
+          clearTimeout(timer);
+          resolve();
+        }
+      };
+      img.onerror = () => { clearTimeout(timer); resolve(); };
+      img.src = url;
+    }));
+    return Promise.all(tasks);
+  };
+
+  window.showLoadingScreen = function (onDone, preloadUrls) {
+    if (Array.isArray(preloadUrls) && preloadUrls.length > 0) {
+      window.preloadImages(preloadUrls);
+    }
     const stage = document.getElementById("stage");
     if (!stage) {
       if (typeof onDone === "function") onDone();

@@ -52,6 +52,15 @@
     const stage = document.getElementById("stage");
     if (!stage) return;
 
+    if (typeof window.preloadImages === "function") {
+      window.preloadImages([
+        "assets/map_bg.webp",
+        "assets/optimized/floating_island.png",
+        "assets/portal.gif",
+        "assets/2nd_image.webp"
+      ]);
+    }
+
     const world = document.getElementById("world");
     const speech = document.getElementById("speech-layer");
     if (world) world.style.display = "none";
@@ -166,8 +175,14 @@
               window.startIntroFlow();
             }
           };
+          const levelAssets = lvl.id === "lvl3"
+            ? ["assets/camp_bg.webp", "assets/battery_pic.webp", "assets/2nd_image.webp", "assets/optimized/character.webp", "assets/optimized/dog.webp"]
+            : lvl.id === "lvl2"
+            ? ["assets/workshop_bg.webp", "assets/breaker_pic.webp", "assets/2nd_image.webp", "assets/optimized/character.webp", "assets/optimized/dog.webp"]
+            : ["assets/optimized/background.jpeg", "assets/optimized/on_pic.webp", "assets/2nd_image.webp", "assets/optimized/character.webp", "assets/optimized/dog.webp"];
+
           if (typeof window.showLoadingScreen === "function") {
-            window.showLoadingScreen(launch);
+            window.showLoadingScreen(launch, levelAssets);
           } else {
             launch();
           }

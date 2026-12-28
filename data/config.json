@@ -13,8 +13,8 @@
     "crane": "assets/optimized/crane.webp",
     "electromagnetOff": "assets/optimized/electromagnet_off.png",
     "electromagnetOn": "assets/optimized/electromagnet_on.png",
-    "operator": "assets/optimized/character.png",
-    "dog": "assets/optimized/dog.png",
+    "operator": "assets/optimized/character.webp",
+    "dog": "assets/optimized/dog.webp",
     "onPic": "assets/optimized/on_pic.webp"
   },
   "objects": {

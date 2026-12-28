@@ -53,7 +53,7 @@
 
     const bgImg = document.createElement("img");
     bgImg.className = "lvl2-bg";
-    bgImg.src = "assets/workshop_bg.png";
+    bgImg.src = "assets/workshop_bg.webp";
     bgImg.alt = "Workshop background";
     bgImg.onerror = () => {
       bgImg.replaceWith(createWorkshopFallbackSvg());
@@ -61,12 +61,12 @@
 
     const opImg = document.createElement("img");
     opImg.className = "lvl2-char-op";
-    opImg.src = "assets/optimized/character.png";
+    opImg.src = "assets/optimized/character.webp";
     opImg.alt = "Operator";
 
     const dogImg = document.createElement("img");
     dogImg.className = "lvl2-char-dog";
-    dogImg.src = "assets/optimized/dog.png";
+    dogImg.src = "assets/optimized/dog.webp";
     dogImg.alt = "Dog";
 
     const opShadow = document.createElement("div");
@@ -124,7 +124,7 @@
         overlay.id = "lvl2-breaker-overlay";
 
         const brImg = document.createElement("img");
-        brImg.src = "assets/breaker_pic.png";
+        brImg.src = "assets/breaker_pic.webp";
         brImg.alt = "Breaker switch";
         brImg.onerror = () => {
           brImg.replaceWith(createBreakerFallbackSvg());
