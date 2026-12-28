@@ -1,0 +1,24 @@
+{
+  "round1": {
+    "targetTemp": 100,
+    "startTemp": 25,
+    "fixedAmps": 5
+  },
+  "round2": {
+    "meltMin": 1200,
+    "meltMax": 1500,
+    "holdSeconds": 3,
+    "maxAmps": 15,
+    "safeMaxAmps": 11.5
+  },
+  "round3": {
+    "socketMaxAmps": 15,
+    "appliances": [
+      { "id": "heater", "name": "Room Heater", "amps": 8, "icon": "🔥" },
+      { "id": "kettle", "name": "Electric Kettle", "amps": 7, "icon": "🫖" },
+      { "id": "iron", "name": "Electric Iron", "amps": 6, "icon": "🧺" },
+      { "id": "dryer", "name": "Hair Dryer", "amps": 5, "icon": "💨" },
+      { "id": "fan", "name": "Desk Fan", "amps": 1, "icon": "🌀" }
+    ]
+  }
+}

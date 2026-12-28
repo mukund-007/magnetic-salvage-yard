@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "section": "4.2 Heating Effect",
+    "front": "What is the heating effect of electric current?",
+    "back": "When current flows through a conductor, electrical resistance converts some electrical energy into heat.",
+    "keywords": ["Heating effect", "Resistance"]
+  },
+  {
+    "id": 2,
+    "section": "4.2 Resistance",
+    "front": "Why does nichrome heat up much more than copper?",
+    "back": "Nichrome has high electrical resistance; copper has very low resistance, so current glides through copper easily.",
+    "keywords": ["Nichrome", "Copper"]
+  },
+  {
+    "id": 3,
+    "section": "4.2 Factors",
+    "front": "What 4 factors affect how much heat a wire produces?",
+    "back": "1) Material, 2) Length, 3) Thickness, and 4) Duration (plus how strong the current is).",
+    "keywords": ["Material", "Length", "Thickness", "Time"]
+  },
+  {
+    "id": 4,
+    "section": "4.2 Wire Shape",
+    "front": "For the same current, which heats up more: thin-long or thick-short wire?",
+    "back": "Thin and long! Less thickness and greater length mean higher resistance and more heat.",
+    "keywords": ["Thin & Long", "High R"]
+  },
+  {
+    "id": 5,
+    "section": "4.2 Incandescence",
+    "front": "Why do heater coils and bulb filaments glow red-hot?",
+    "back": "When a heating element reaches an extremely high temperature, it emits visible light—called incandescence.",
+    "keywords": ["Incandescence", "Filament"]
+  },
+  {
+    "id": 6,
+    "section": "4.2 Appliances",
+    "front": "Name 5 household appliances that use a heating element.",
+    "back": "Room heater, electric iron, electric kettle, immersion rod, electric stove, and hair dryer.",
+    "keywords": ["Heating element", "Nichrome coil"]
+  },
+  {
+    "id": 7,
+    "section": "4.2 Industry",
+    "front": "How is the heating effect used in heavy industry?",
+    "back": "Giant electric furnaces generate extreme heat to melt and recycle scrap steel.",
+    "keywords": ["Electric furnace", "Scrap steel"]
+  },
+  {
+    "id": 8,
+    "section": "4.2 Safety",
+    "front": "Why are overloaded sockets dangerous, and what protects them?",
+    "back": "Too much current overheats wires, melts plugs, and can start fires. Properly rated wires, fuses, and MCBs prevent this.",
+    "keywords": ["Overloading", "Fuse", "MCB"]
+  }
+]

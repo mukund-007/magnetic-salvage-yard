@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "difficulty": "WARM-UP",
+    "section": "4.3",
+    "question": "You insert two identical copper strips into a fresh lemon and attach a digital voltmeter. What will the voltmeter read?",
+    "hint": "Think about whether two pieces of the exact same metal have any difference in chemical reactivity.",
+    "options": [
+      "0.00 V, because identical metals produce no potential difference.",
+      "1.50 V, because lemon juice always creates 1.5 V regardless of the metal.",
+      "3.00 V, because copper is a very good conductor.",
+      "0.90 V, because two strips count as two cells."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Exact! A galvanic cell needs two DIFFERENT metals to create a potential difference.",
+    "wrongFeedback": {
+      "1": "Wrong: The electrolyte alone cannot generate voltage—voltage comes from the reactivity difference between two different electrodes.",
+      "2": "Wrong: Copper conducts well, but two identical copper strips pull on electrons equally, giving zero net voltage.",
+      "3": "Wrong: Two strips in one lemon only make a single cell—and with matching metals, that cell gives 0.00 V."
+    },
+    "deepDive": "Cell voltage (EMF) arises from the difference in electrode potentials between two dissimilar materials (such as copper and zinc). With identical metals, both half-cell potentials are equal, so E_cell = E_cathode - E_anode = 0 V."
+  },
+  {
+    "id": 2,
+    "difficulty": "WARM-UP",
+    "section": "4.3",
+    "question": "Why does a galvanic cell work in lemon juice or saltwater, but produce 0.00 V in pure distilled water?",
+    "hint": "What carries electric charge through the liquid between the two metal plates?",
+    "options": [
+      "Lemon juice and saltwater contain free dissolved ions that conduct charge inside the cell; pure water does not.",
+      "Pure distilled water freezes the copper strip.",
+      "Saltwater is a solid metal.",
+      "Distilled water destroys electrons on contact."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Spot on! Free mobile ions in an electrolyte complete the internal circuit.",
+    "wrongFeedback": {
+      "1": "Wrong: Distilled water is liquid at room temperature—it simply lacks dissolved ions.",
+      "2": "Wrong: Saltwater is an ionic solution, not a solid metal.",
+      "3": "Wrong: Electrons aren't destroyed; pure water just has virtually no free ions to transport charge between electrodes."
+    },
+    "deepDive": "In the external wire, electrons carry current. Inside the cell's liquid, dissolved ions (from citric acid in lemon juice or Na+ and Cl- in saltwater) carry charge to maintain electrical neutrality. Pure distilled water is a very poor ionic conductor."
+  },
+  {
+    "id": 3,
+    "difficulty": "APPLIED",
+    "section": "4.3",
+    "question": "Three copper-zinc lemon cells wired in series read +2.70 V on a multimeter, yet the 2.0 V red LED connected to them stays completely dark. What is the most likely fix?",
+    "hint": "Check whether the component allows current in both directions.",
+    "options": [
+      "Flip the LED so its longer leg (+) connects to the positive (copper) side.",
+      "Replace the zinc nails with plastic rods.",
+      "Swap lemon juice for pure distilled water.",
+      "Remove two lemons so voltage drops to 0.90 V."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Right! LEDs are one-way diodes—reversing them blocks current completely.",
+    "wrongFeedback": {
+      "1": "Wrong: Plastic is an insulator and would drop the cell voltage to 0.00 V.",
+      "2": "Wrong: Pure distilled water lacks ions and stops the galvanic reaction.",
+      "3": "Wrong: Dropping voltage to 0.90 V falls below the red LED's 2.0 V forward threshold."
+    },
+    "deepDive": "An LED (Light Emitting Diode) conducts significantly only when forward-biased—anode (longer lead, +) at higher potential than cathode (shorter lead, -) by at least its forward voltage (~1.8–2.0 V for red LEDs)."
+  },
+  {
+    "id": 4,
+    "difficulty": "APPLIED",
+    "section": "4.3",
+    "question": "Why is a standard 1.5 V household torch battery called a 'dry cell' even though chemical reactions inside it need moisture?",
+    "hint": "Compare what is inside a dry cell versus a glass beaker of liquid acid.",
+    "options": [
+      "Its electrolyte is a thick moist paste rather than a free-flowing liquid that could spill.",
+      "It contains zero chemicals—only dry sand and air.",
+      "It only works in dry desert climates.",
+      "It generates electricity from static friction between dry cloth and zinc."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Correct! A moist ammonium chloride paste lets ions move without leaking liquid.",
+    "wrongFeedback": {
+      "1": "Wrong: Dry sand cannot conduct ions; a dry cell definitely relies on an active chemical electrolyte.",
+      "2": "Wrong: Dry cells work in normal humid or dry rooms—the name refers to the non-liquid paste inside.",
+      "3": "Wrong: Dry cells convert chemical energy to electrical energy, not static friction."
+    },
+    "deepDive": "A zinc-carbon dry cell uses a moist paste of ammonium chloride (NH4Cl) and zinc chloride (ZnCl2) instead of a liquid electrolyte. That makes it portable and spill-resistant while still allowing ionic conduction."
+  },
+  {
+    "id": 5,
+    "difficulty": "APPLIED",
+    "section": "4.3",
+    "question": "Inside a standard zinc-carbon dry cell, which parts act as the positive (+) and negative (-) terminals?",
+    "hint": "Recall the center rod with the metal cap versus the outer metal body.",
+    "options": [
+      "Carbon (graphite) rod with metal cap is positive (+); zinc metal casing is negative (-).",
+      "Zinc metal casing is positive (+); carbon rod is negative (-).",
+      "Paper label outside is positive (+); paste is negative (-).",
+      "Both the carbon rod and zinc casing are positive (+)."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Nailed it! Carbon cap is (+), zinc container is (-).",
+    "wrongFeedback": {
+      "1": "Wrong: That's flipped—zinc oxidizes and supplies electrons, making the zinc casing the negative (-) terminal.",
+      "2": "Wrong: The outer label is an insulator, and the paste is the electrolyte between the terminals.",
+      "3": "Wrong: A working cell must have one positive and one negative terminal."
+    },
+    "deepDive": "During discharge, the outer zinc can oxidizes (releasing electrons to the external circuit, making it the negative terminal), while reduction occurs around the central carbon rod surrounded by manganese dioxide (MnO2), making the metal cap positive."
+  },
+  {
+    "id": 6,
+    "difficulty": "TRICKY",
+    "section": "4.3",
+    "question": "You insert two fresh 1.5 V dry cells into a torch, but accidentally put the second cell in backward so the two positive (+) caps touch each other. What is the net voltage?",
+    "hint": "When two equal cells push in opposite directions, what happens to their voltages?",
+    "options": [
+      "0.0 V, because the two equal 1.5 V cells oppose and cancel each other out.",
+      "3.0 V, because any two 1.5 V cells always add up.",
+      "1.5 V, because only one cell turns on.",
+      "4.5 V, because touching positive caps boosts voltage."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Sharp! Series-opposing cells subtract: 1.5 V - 1.5 V = 0.0 V.",
+    "wrongFeedback": {
+      "1": "Wrong: Cells only add (3.0 V) when wired '+' to '-' (series aiding).",
+      "2": "Wrong: Both cells still push in the circuit—just in opposite directions, canceling to zero.",
+      "3": "Wrong: Reversing a cell never multiplies voltage; it opposes the other cell."
+    },
+    "deepDive": "Voltages in series add algebraically according to polarity. Connected '+' to '-', V_net = +1.5 V + 1.5 V = 3.0 V. Connected '+' to '+' (series opposing), V_net = +1.5 V - 1.5 V = 0.0 V."
+  },
+  {
+    "id": 7,
+    "difficulty": "TRICKY",
+    "section": "4.3",
+    "question": "A 3-cell lemon battery measures 2.70 V on a voltmeter—higher than a single 1.5 V dry cell—yet it cannot spin a small 1.5 V DC motor. Why?",
+    "hint": "Think about what limits the amount of CURRENT (amps) a lemon cell can deliver under load.",
+    "options": [
+      "Lemon cells have very high internal resistance, so their voltage collapses under the high current a motor needs.",
+      "Motors only run on AC electricity, never DC.",
+      "2.70 V is too small a number to move any metal.",
+      "Lemon juice electricity is a different kind of electricity than dry cell electricity."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Excellent physics! Open-circuit voltage isn't enough—internal resistance limits real current delivery.",
+    "wrongFeedback": {
+      "1": "Wrong: Standard toy and cordless drill motors are DC motors designed specifically for battery power.",
+      "2": "Wrong: A single 1.5 V dry cell (lower voltage!) spins the motor easily because it can deliver much higher current.",
+      "3": "Wrong: Electrons are identical everywhere—the difference is internal resistance inside the cell."
+    },
+    "deepDive": "A real cell behaves like an ideal voltage source E in series with an internal resistance r, so terminal voltage under load is V = E - I·r. Because a lemon cell has a huge internal resistance (hundreds of ohms), drawing motor current causes V to collapse near zero, whereas a dry cell or Li-ion cell has very low internal resistance."
+  },
+  {
+    "id": 8,
+    "difficulty": "APPLIED",
+    "section": "4.3",
+    "question": "Why do smartphones, laptops, and electric vehicles use rechargeable Lithium-ion (Li-ion) batteries instead of zinc-carbon dry cells?",
+    "hint": "Compare reusability, energy storage, and high-current performance.",
+    "options": [
+      "Li-ion cells are secondary (reversible) batteries with high energy density and low internal resistance for heavy loads.",
+      "Li-ion batteries never lose charge and run forever without recharging.",
+      "Zinc-carbon cells have higher voltage per cell than Li-ion cells.",
+      "Li-ion batteries do not use any chemical reactions."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Right! Reversible chemistry + high energy density + strong current delivery make Li-ion ideal.",
+    "wrongFeedback": {
+      "1": "Wrong: All batteries deplete during use—Li-ion just allows you to reverse the chemistry hundreds of times via charging.",
+      "2": "Wrong: A single Li-ion cell is ~3.7 V nominal, which is more than double a 1.5 V zinc-carbon dry cell.",
+      "3": "Wrong: Li-ion batteries work via electrochemical lithium-ion intercalation between electrodes."
+    },
+    "deepDive": "Secondary (rechargeable) Lithium-ion cells shuttle lithium ions reversibly between cathode and anode during discharge and charging. They deliver ~3.6–3.7 V per cell, handle high current draws, and can be recharged hundreds to thousands of cycles."
+  },
+  {
+    "id": 9,
+    "difficulty": "HARD",
+    "section": "4.3",
+    "question": "A primary zinc-carbon dry cell has dropped to 0.8 V and can no longer power a clock. Why is it dangerous to force it onto a battery charger?",
+    "hint": "Think about what happens when you push reverse current into an irreversible chemical cell.",
+    "options": [
+      "Its chemical reaction is irreversible—forcing reverse current causes gas buildup, overheating, leakage, or rupture.",
+      "It will safely recharge to 12 V instead of 1.5 V.",
+      "Nothing happens—charging a dry cell makes it brand new.",
+      "The carbon rod turns into solid copper."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Safety first! Primary cells are strictly single-use—never attempt to recharge them.",
+    "wrongFeedback": {
+      "1": "Wrong: You cannot safely charge a primary cell at all, and it certainly won't turn into a 12 V battery.",
+      "2": "Wrong: Pushing reverse current into a primary cell drives unwanted side reactions that generate heat and gas.",
+      "3": "Wrong: Chemical reactions inside a cell cannot transmute carbon into copper."
+    },
+    "deepDive": "In a discharged zinc-carbon cell, the zinc casing has corroded and irreversible side products have formed. Applying reverse charging current decomposes the electrolyte into hydrogen gas and heat inside a sealed can, risking corrosive leaks or bursting."
+  },
+  {
+    "id": 10,
+    "difficulty": "BOSS",
+    "section": "4.3",
+    "question": "You finish field testing with three items: a dead zinc-carbon dry cell, a drained 3.7 V Li-ion pack, and a lemon-copper-zinc demo rig. What is the scientifically sound plan?",
+    "hint": "Match each cell type to its proper reuse or disposal protocol.",
+    "options": [
+      "Recycle the dead dry cell in Hazardous E-Waste, recharge the Li-ion pack on a proper charger, and clean/reuse the metal electrodes.",
+      "Put the dead dry cell on the Li-ion charger and throw the Li-ion pack in regular household trash.",
+      "Throw both the dead dry cell and Li-ion pack into regular trash and burn them.",
+      "Use the lemon demo rig to recharge the 3.7 V Li-ion pack."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Master DC engineer! Safe recycling, proper charging, and realistic voltage/current thinking.",
+    "wrongFeedback": {
+      "1": "Wrong: Charging a primary dry cell is a leak/burst hazard, and throwing Li-ion packs in regular trash risks thermal fires and toxic pollution.",
+      "2": "Wrong: Never burn or landfill batteries—heavy metals pollute soil/water and trapped cells can explode when heated.",
+      "3": "Wrong: A weak high-resistance lemon cell cannot safely regulate the voltage/current needed to charge a 3.7 V Li-ion pack."
+    },
+    "deepDive": "Responsible battery engineering closes the full lifecycle: primary cells go to designated E-Waste collection to recover metals and contain toxic electrolytes; secondary Li-ion packs are recharged with matched CC/CV chargers; and simple metal electrodes can be cleaned and reused."
+  }
+]

@@ -237,3 +237,49 @@
   font-size: 36px;
   font-weight: 900;
 }
+
+/* Level 1 3-Layer Monitor Frame for Flashcards */
+#flashcards-screen {
+  background: #0f172a;
+}
+
+#flashcards-screen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/optimized/background.jpeg") center / cover no-repeat;
+  filter: brightness(0.50) blur(1.5px);
+  transform: scale(1.02);
+  z-index: 0;
+  pointer-events: none;
+}
+
+#flashcards-screen > * {
+  position: relative;
+  z-index: 1;
+}
+
+#flashcards-screen .fc-center {
+  position: relative;
+  background: url("../assets/2nd_image.png") center / 100% 100% no-repeat;
+  border: 4px solid #111827;
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 #111827;
+  padding: 18px 24px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+#flashcards-screen .fc-center::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.16);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#flashcards-screen .fc-center > * {
+  position: relative;
+  z-index: 1;
+}

@@ -1,6 +1,8 @@
 (function () {
   "use strict";
 
+  const DEV_UNLOCK_LVL2 = true; // Set to false for final demo
+  const DEV_UNLOCK_LVL3 = true; // Set to false for final demo
   const STORAGE_KEY = "msy_progress_v1";
 
   window.getLevelProgress = function () {
@@ -97,10 +99,23 @@
       }
     });
 
+    const lvl1Stars = Number(progress["lvl1"] || 0);
+    const lvl2Stars = Number(progress["lvl2"] || 0);
+    const lvl3Stars = Number(progress["lvl3"] || 0);
+    const hasUnlockParam = new URLSearchParams(window.location.search).get("unlock") === "1";
+    const forceUnlockLvl2 = DEV_UNLOCK_LVL2 || hasUnlockParam;
+    const forceUnlockLvl3 = DEV_UNLOCK_LVL3 || hasUnlockParam;
+    const activeFrontierId = lvl1Stars < 1 ? "lvl1" : lvl2Stars < 1 ? "lvl2" : lvl3Stars < 1 ? "lvl3" : null;
+
     levels.forEach((lvl, idx) => {
       const pos = positions[idx] || positions[0];
-      const unlocked = lvl.status === "unlocked";
+      const unlocked =
+        lvl.id === "lvl1" ||
+        (lvl.id === "lvl2" && (lvl1Stars >= 1 || forceUnlockLvl2)) ||
+        (lvl.id === "lvl3" && (lvl2Stars >= 1 || forceUnlockLvl3));
       const earned = Number(progress[lvl.id] || 0);
+      const completed = earned >= 1;
+      const isFrontier = lvl.id === activeFrontierId;
 
       const btn = document.createElement("button");
       btn.type = "button";
@@ -112,10 +127,20 @@
         .map((n) => `<span class="map-star ${n <= earned ? "earned" : ""}">★</span>`)
         .join("");
 
+      const avatarHtml = isFrontier
+        ? `<div class="map-avatar-pin"><img src="assets/chibi/operator_proud.png" alt="Operator" /></div>`
+        : "";
+      const actionHtml = !unlocked
+        ? getPadlockSvg()
+        : completed
+        ? `<span class="map-review-ribbon">REVIEW</span>`
+        : `<span class="map-play-ribbon">PLAY</span>`;
+
       btn.innerHTML = `
         <img class="map-island-img" src="assets/optimized/floating_island.png" alt="${lvl.title}" />
         <span class="map-island-badge">${lvl.number}</span>
-        ${unlocked ? `<div class="map-avatar-pin"><img src="assets/chibi/operator_proud.png" alt="Operator" /></div><span class="map-play-ribbon">PLAY</span>` : getPadlockSvg()}
+        ${avatarHtml}
+        ${actionHtml}
         <span class="map-island-title">${lvl.title}</span>
         <div class="map-stars-row">${starsHtml}</div>
       `;
@@ -126,10 +151,25 @@
         if (unlocked) {
           root.style.display = "none";
           root.remove();
-          if (world) world.style.display = "";
-          if (speech) speech.style.display = "";
-          if (typeof window.startIntroFlow === "function") {
-            window.startIntroFlow();
+          const launch = () => {
+            if (lvl.id === "lvl3") {
+              if (typeof window.startLvl3Intro === "function") {
+                window.startLvl3Intro();
+              } else if (typeof window.startLvl3Game === "function") {
+                window.startLvl3Game();
+              }
+            } else if (lvl.id === "lvl2" && typeof window.startLvl2Intro === "function") {
+              window.startLvl2Intro();
+            } else if (typeof window.startIntroFlow === "function") {
+              if (world) world.style.display = "";
+              if (speech) speech.style.display = "";
+              window.startIntroFlow();
+            }
+          };
+          if (typeof window.showLoadingScreen === "function") {
+            window.showLoadingScreen(launch);
+          } else {
+            launch();
           }
         } else {
           btn.classList.remove("shake");
@@ -140,10 +180,11 @@
           tip.className = "map-tooltip";
           tip.style.left = `${Math.min(950, pos.left)}px`;
           tip.style.top = `${Math.max(85, pos.top - 125)}px`;
+          const teaserText = lvl.id === "lvl2" ? "Complete Level 1 to unlock!" : (lvl.teaser || "");
           tip.innerHTML = `
             <span class="map-tooltip-tag">LOCKED — COMING SOON!</span>
             <h3 class="map-tooltip-title">${lvl.title}</h3>
-            <p class="map-tooltip-teaser">${lvl.teaser || ""}</p>
+            <p class="map-tooltip-teaser">${teaserText}</p>
             <button type="button" class="map-tooltip-ok">OK</button>
           `;
           tip.querySelector(".map-tooltip-ok").addEventListener("click", closeTooltip);

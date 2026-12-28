@@ -1,0 +1,622 @@
+/* Level 3: 3-Layer Monitor Frame ("DC POWER ENGINEER") */
+#lvl3-game {
+  position: absolute;
+  inset: 0;
+  z-index: 68;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 28px;
+  background: #0f172a;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#lvl3-game::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/camp_bg.jpg") center / cover no-repeat,
+              linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  filter: brightness(0.55) blur(1.5px);
+  transform: scale(1.02);
+  z-index: 0;
+  pointer-events: none;
+}
+
+#lvl3-game > * {
+  position: relative;
+  z-index: 1;
+}
+
+.g3-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.g3-portraits {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.g3-portrait {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 3px solid #111827;
+  object-fit: contain;
+}
+
+.g3-speech {
+  max-width: 520px;
+  padding: 10px 14px;
+  background: #FFFFFF;
+  color: #111827;
+  font-size: 15px;
+  font-weight: 800;
+  border: 3px solid #111827;
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 #111827;
+}
+
+.g3-round-badge {
+  padding: 8px 18px;
+  background: #FFD600;
+  color: #111827;
+  font-size: 18px;
+  font-weight: 900;
+  border: 3px solid #111827;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 #111827;
+  white-space: nowrap;
+}
+
+.g3-monitor {
+  position: relative;
+  flex: 1;
+  background: url("../assets/2nd_image.png") center / 100% 100% no-repeat;
+  border: 4px solid #111827;
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 #111827;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.g3-monitor::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.16);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.g3-monitor > * {
+  position: relative;
+  z-index: 1;
+}
+
+.g3-playfield {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  min-height: 0;
+}
+
+.g3-dock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+  background: #0F172A;
+  color: #FFFFFF;
+  border-top: 4px solid #111827;
+  flex-wrap: wrap;
+}
+
+.g3-btn {
+  min-height: 48px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 900;
+  background: #FF7A00;
+  color: #FFFFFF;
+  border: 3px solid #111827;
+  border-radius: 10px;
+  box-shadow: 2px 2px 0 #111827;
+  cursor: pointer;
+}
+
+.g3-btn.secondary {
+  background: #f1f5f9;
+  color: #111827;
+}
+
+.g3-btn.secondary.active {
+  background: #FFD600;
+}
+
+.g3-pill {
+  padding: 6px 14px;
+  background: #0F172A;
+  color: #FFD600;
+  font-size: 15px;
+  font-weight: 900;
+  border: 2px solid #111827;
+  border-radius: 10px;
+}
+
+/* Round 2 Grid */
+.g3-r2-wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.g3-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 82px);
+  grid-template-rows: repeat(3, 82px);
+  gap: 6px;
+}
+
+.g3-tile {
+  width: 82px;
+  height: 82px;
+  background: rgba(15, 23, 42, 0.88);
+  border: 3px solid #111827;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.g3-tile.pcb-empty {
+  background: rgba(15, 23, 42, 0.35);
+  border-color: rgba(17, 24, 39, 0.45);
+  cursor: default;
+}
+
+.g3-tile.pcb-bus {
+  background: rgba(30, 41, 59, 0.9);
+  cursor: default;
+}
+
+.g3-r2-cell-btn {
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+/* Round 3 Bench */
+.g3-r3-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.g3-r3-row {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+
+.g3-card {
+  flex: 1;
+  max-width: 280px;
+  padding: 12px;
+  background: rgba(15, 23, 42, 0.9);
+  color: #FFFFFF;
+  border: 3px solid #111827;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.g3-card.selected {
+  border-color: #FFD600;
+  box-shadow: 0 0 0 3px rgba(255, 214, 0, 0.45);
+}
+
+.g3-card.done {
+  border-color: #22c55e;
+}
+
+.g3-win-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  background: rgba(15, 23, 42, 0.88);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.g3-win-title {
+  margin: 0;
+  font-size: 50px;
+  font-weight: 900;
+  color: #FFD600;
+  text-shadow: 4px 4px 0 #111827;
+}
+
+/* Level 3 Intro & Chibi Lab */
+#lvl3-intro {
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  background: #1e293b;
+  overflow: hidden;
+}
+
+.lvl3-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lvl3-wrap-op {
+  position: absolute;
+  left: 53%;
+  bottom: 4%;
+  height: 62%;
+  transform: translateX(-50%);
+  transform-origin: bottom center;
+  animation: lvl3OpBreathe 3.2s ease-in-out infinite;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.lvl3-wrap-dog {
+  position: absolute;
+  left: 45.5%;
+  top: 37%;
+  height: 32%;
+  transform: translate(-50%, -50%);
+  animation: lvl3DogHover 2s ease-in-out infinite;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.lvl3-wrap-op img,
+.lvl3-wrap-dog img {
+  height: 100%;
+  width: auto;
+  display: block;
+  transform: scaleX(-1);
+  transform-origin: center center;
+  filter: brightness(0.86) contrast(1.06) drop-shadow(0 8px 14px rgba(5, 10, 25, 0.45));
+}
+
+.lvl3-shadow-op {
+  position: absolute;
+  left: 53%;
+  bottom: 4%;
+  width: 180px;
+  height: 28px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.72) 0%, transparent 72%);
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes lvl3OpBreathe {
+  0%, 100% { transform: translateX(-50%) scaleY(1); }
+  50% { transform: translateX(-50%) scaleY(1.012); }
+}
+
+@keyframes lvl3DogHover {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50% { transform: translate(-50%, -50%) translateY(-8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lvl3-wrap-op,
+  .lvl3-wrap-dog {
+    animation: none;
+  }
+}
+
+.lvl3-bubble {
+  position: absolute;
+  max-width: 520px;
+  padding: 14px 18px;
+  background: #FFFFFF;
+  color: #111827;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.3;
+  border: 3px solid #111827;
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 #111827;
+  z-index: 30;
+  cursor: pointer;
+}
+
+.lvl3-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  left: 28px;
+  border-width: 14px 12px 0 0;
+  border-style: solid;
+  border-color: #111827 transparent transparent transparent;
+}
+
+.lvl3-bubble.operator-tail::after {
+  left: 110px;
+}
+
+.lvl3-switch-btn {
+  position: absolute;
+  right: 32px;
+  bottom: 28px;
+  min-width: 130px;
+  min-height: 56px;
+  padding: 10px 20px;
+  background: #FF7A00;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 900;
+  border: 3px solid #111827;
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 #111827;
+  cursor: pointer;
+  z-index: 20;
+  animation: lvl2Pulse 1s ease-in-out infinite;
+}
+
+#lvl3-meter-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 62;
+  background: #0f172a;
+  opacity: 0;
+  transition: opacity 400ms ease;
+}
+
+#lvl3-meter-overlay.visible {
+  opacity: 1;
+}
+
+#lvl3-meter-overlay img,
+#lvl3-meter-overlay svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lvl3-dial-ring {
+  position: absolute;
+  left: 43%;
+  top: 53%;
+  width: 120px;
+  height: 120px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 4px solid #FFD600;
+  background: rgba(255, 122, 0, 0.25);
+  cursor: pointer;
+  animation: lvl2Pulse 1s ease-in-out infinite;
+}
+
+#lvl3-lab {
+  position: absolute;
+  inset: 0;
+  z-index: 65;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 28px;
+  background: #0f172a;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#lvl3-lab::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/camp_bg.jpg") center / cover no-repeat,
+              linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  filter: brightness(0.55) blur(1.5px);
+  transform: scale(1.02);
+  z-index: 0;
+  pointer-events: none;
+}
+
+#lvl3-lab > * {
+  position: relative;
+  z-index: 1;
+}
+
+.g3-btn:disabled {
+  background: #CBD5E1;
+  color: #475569;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Level 3 Lab Guided Walkthrough & Circuit Polish */
+.l3-steps-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.l3-step-pill {
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 900;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.78);
+  color: #cbd5e1;
+  border: 2px solid #111827;
+}
+
+.l3-step-pill.active {
+  background: #FFD600;
+  color: #111827;
+}
+
+.l3-step-pill.done {
+  background: #22c55e;
+  color: #052e16;
+}
+
+.guide-pulse {
+  box-shadow: 0 0 0 3px #FFD600, 0 0 14px rgba(255, 214, 0, 0.85) !important;
+  animation: l3GuidePulse 1s ease-in-out infinite;
+}
+
+@keyframes l3GuidePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.l3-ctrl-col {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.l3-micro-label {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.8px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.l3-wire-flow {
+  stroke-dasharray: 10 8;
+  animation: l3WireFlow 0.7s linear infinite;
+}
+
+@keyframes l3WireFlow {
+  to { stroke-dashoffset: -18; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guide-pulse,
+  .l3-wire-flow {
+    animation: none;
+  }
+}
+
+/* Round 3 Field Power Management Polish */
+.g3-card.depleted {
+  filter: grayscale(80%) opacity(0.8);
+}
+
+.g3-card.flash-red,
+.g3-btn.flash-red {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.55) !important;
+  animation: g3Shake 340ms ease-in-out;
+}
+
+@keyframes g3Shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.g3-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.g3-spec-badge {
+  padding: 2px 7px;
+  font-size: 10px;
+  font-weight: 900;
+  border-radius: 999px;
+  background: #334155;
+  color: #f8fafc;
+}
+
+.g3-spec-badge.amber {
+  background: #f59e0b;
+  color: #111827;
+}
+
+.g3-spec-badge.green {
+  background: #22c55e;
+  color: #052e16;
+}
+
+.g3-spec-badge.red {
+  background: #ef4444;
+  color: #FFFFFF;
+}
+
+.g3-fuel-bar {
+  width: 100%;
+  height: 10px;
+  background: #334155;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid #111827;
+}
+
+.g3-fuel-fill {
+  height: 100%;
+  transition: width 450ms ease, background-color 300ms ease;
+}
+
+/* Round 3 Clean White Briefing on 2nd_image */
+.g3-briefing-wrap {
+  padding: 10px 24px 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.g3-task-counter {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  color: #FDE047;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.g3-briefing-text {
+  margin: 0;
+  max-width: 920px;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #FFFFFF;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+}
+
+.g3-briefing-text strong {
+  color: #FDE047;
+}

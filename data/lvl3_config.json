@@ -1,0 +1,28 @@
+{
+  "round1": {
+    "ledThresholdV": 2.0,
+    "electrodes": [
+      { "id": "cu", "name": "Copper Pipe (Cu)", "potential": 0.34, "path": "assets/scrap/copper_pipe.png" },
+      { "id": "fe", "name": "Iron Bolt (Fe)", "potential": -0.16, "path": "assets/scrap/iron_bolt.png" },
+      { "id": "al", "name": "Aluminium Can (Al)", "potential": -0.66, "path": "assets/scrap/aluminium_can.png" },
+      { "id": "pl", "name": "Plastic Scrap", "potential": null, "path": "assets/scrap/plastic_scrap.png" }
+    ],
+    "electrolytes": [
+      { "id": "distilled", "name": "Distilled Water", "active": false },
+      { "id": "lemon", "name": "Lemon Juice (Acid)", "active": true },
+      { "id": "saltwater", "name": "Saltwater (NaCl)", "active": true }
+    ]
+  },
+  "round3": {
+    "sources": [
+      { "id": "lemon", "name": "Galvanic Lemon Stack", "voltage": 2.7, "maxMa": 2, "rechargeable": false },
+      { "id": "dry", "name": "Primary Dry Cell Pack", "voltage": 3.0, "maxMa": 150, "rechargeable": false },
+      { "id": "liion", "name": "Rechargeable Li-ion Pack", "voltage": 3.7, "maxMa": 2500, "rechargeable": true }
+    ],
+    "devices": [
+      { "id": "led", "name": "LED Status Indicator", "minV": 2.0, "drawMa": 2 },
+      { "id": "sensor", "name": "Digital Sensor Module", "minV": 3.0, "drawMa": 20 },
+      { "id": "drill", "name": "Cordless Workshop Drill", "minV": 3.5, "drawMa": 1500 }
+    ]
+  }
+}

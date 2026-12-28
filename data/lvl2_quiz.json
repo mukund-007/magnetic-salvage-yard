@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "difficulty": "WARM-UP",
+    "section": "4.2",
+    "question": "In Activity 4.5, a nichrome wire warms up after current flows through it for 30 seconds. What causes this temperature rise?",
+    "hint": "Think about what opposes the moving electric charges inside the wire.",
+    "options": [
+      "Electrical resistance opposes the current and converts electrical energy into heat.",
+      "The wire pulls heat out of the surrounding air.",
+      "The battery pushes hot liquid through the inside of the wire.",
+      "Magnetic poles on the wire rub together."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Spot on! Resistance converts part of the electrical energy into heat.",
+    "wrongFeedback": {
+      "1": "Wrong: The wire warms up above room temperature—heat comes from electrical energy inside the circuit, not the air.",
+      "2": "Wrong: Wires carry electric current, not hot liquid.",
+      "3": "Wrong: Wire heating comes from electrical resistance, not magnetic poles rubbing."
+    },
+    "deepDive": "As drifting electrons move through a conductor, they collide with the material's atoms and transfer energy to them. This opposition to current flow is electrical resistance (R), which converts electrical energy into thermal energy (Joule heating)."
+  },
+  {
+    "id": 2,
+    "difficulty": "WARM-UP",
+    "section": "4.2",
+    "question": "You connect identical lengths and thicknesses of copper wire and nichrome wire to the same battery one at a time. Which wire gets noticeably hotter, and why?",
+    "hint": "Compare how strongly copper and nichrome resist electric current.",
+    "options": [
+      "Copper, because copper has higher resistance than nichrome.",
+      "Nichrome, because nichrome has much higher resistance than copper.",
+      "Both reach the exact same temperature because they have the same size.",
+      "Neither gets warm because metals cannot produce heat."
+    ],
+    "correctIndex": 1,
+    "correctFeedback": "Right! Nichrome's high resistance makes it ideal for heating elements.",
+    "wrongFeedback": {
+      "0": "Wrong: Copper actually has very LOW resistance—that's why it's used for connecting wires, not heaters.",
+      "2": "Wrong: Even with the exact same dimensions, different materials have very different resistances.",
+      "3": "Wrong: Metals carrying current do produce heat whenever they offer resistance."
+    },
+    "deepDive": "NCERT compares copper and nichrome wires of the same length and thickness. Because nichrome has a much higher resistivity than copper, it offers far more opposition to current and heats up strongly."
+  },
+  {
+    "id": 3,
+    "difficulty": "APPLIED",
+    "section": "4.2",
+    "question": "When you switch on an electric room heater, its coil turns bright orange-red. Why does the coil emit visible light?",
+    "hint": "Think about what happens to metal when it gets extremely hot.",
+    "options": [
+      "The coil gets so hot from resistance heating that it glows (incandescence).",
+      "Orange paint on the coil lights up when touched by electricity.",
+      "Electric current itself is naturally bright orange.",
+      "Air around the heater catches fire inside the coil."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Exactly! Extremely hot heating elements emit visible light—incandescence.",
+    "wrongFeedback": {
+      "1": "Wrong: Heating coils aren't painted to glow; bare nichrome glows purely because of its high temperature.",
+      "2": "Wrong: Electric current is invisible; what you see is light radiated by the red-hot metal.",
+      "3": "Wrong: The coil isn't burning—it's glowing hot without catching fire."
+    },
+    "deepDive": "This glow is called incandescence: when a resistive element (like a room heater coil or an incandescent lamp filament) reaches a very high temperature, it radiates visible red, orange, or white light."
+  },
+  {
+    "id": 4,
+    "difficulty": "APPLIED",
+    "section": "4.2",
+    "question": "Two nichrome wires carry the EXACT same electric current for 1 minute. Wire A is thin and long; Wire B is thick and short. Which produces more heat?",
+    "hint": "Ask which wire makes it harder for current to squeeze through.",
+    "options": [
+      "Wire B (thick and short), because it holds more metal.",
+      "Wire A (thin and long), because it has higher resistance.",
+      "Both produce the exact same heat because both are made of nichrome.",
+      "Wire B, because shorter wires always have higher resistance."
+    ],
+    "correctIndex": 1,
+    "correctFeedback": "Correct! Longer and thinner wires have higher resistance, producing more heat for the same current.",
+    "wrongFeedback": {
+      "0": "Wrong: A thicker, shorter path is easier for current to pass through, so its resistance is lower.",
+      "2": "Wrong: Material isn't the only factor—wire length and thickness also change resistance.",
+      "3": "Wrong: Shorter wires have LOWER resistance, not higher."
+    },
+    "deepDive": "Wire resistance follows R = ρ × (L / A): increasing length (L) increases resistance, while increasing thickness/cross-sectional area (A) decreases resistance. At the same current I, higher resistance produces more heat (H = I²Rt)."
+  },
+  {
+    "id": 5,
+    "difficulty": "APPLIED",
+    "section": "4.2",
+    "question": "In a school experiment, 1 cell makes a nichrome wire slightly warm in 15 seconds. How can you make the SAME wire much hotter without replacing it?",
+    "hint": "Think about the battery power and how long the switch stays ON.",
+    "options": [
+      "Use 2 cells in series to increase current and keep the switch ON longer.",
+      "Turn the switch ON for only 1 second with 1 cell.",
+      "Replace the cell with a plastic block.",
+      "Flip the battery terminals backward for 15 seconds."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Nice! Stronger current and longer duration both boost total heat produced.",
+    "wrongFeedback": {
+      "1": "Wrong: Shorter duration gives the wire less time to convert electrical energy into heat.",
+      "2": "Wrong: Plastic is an insulator and provides zero current.",
+      "3": "Wrong: Reversing current direction does NOT increase heat—heating happens equally in either direction."
+    },
+    "deepDive": "In NCERT's activity, adding more cells increases the current flowing through the nichrome wire, and keeping the circuit closed for a longer duration allows more electrical energy to convert into thermal energy."
+  },
+  {
+    "id": 6,
+    "difficulty": "TRICKY",
+    "section": "4.2",
+    "question": "A heater coil keeps the same resistance and runs for the same time, but the electric current through it is DOUBLED (2×). How does the heat produced change?",
+    "hint": "Heat grows much faster than current—it depends on current SQUARED.",
+    "options": [
+      "Heat stays the same.",
+      "Heat doubles (2×).",
+      "Heat becomes FOUR times greater (4×).",
+      "Heat drops to half (0.5×)."
+    ],
+    "correctIndex": 2,
+    "correctFeedback": "Sharp physics! Because heat depends on I², doubling current quadruples the heat.",
+    "wrongFeedback": {
+      "0": "Wrong: More current pushes way more energy through the same resistance.",
+      "1": "Wrong: It's a common trap! Heat doesn't just double—it rises with the SQUARE of current (2² = 4).",
+      "3": "Wrong: Higher current increases heating, never reduces it."
+    },
+    "deepDive": "By Joule's Law of Heating, H = I²Rt. When resistance (R) and time (t) stay constant, H is proportional to I². So doubling current (2I) produces (2)² = 4 times as much heat—which is also why high current spikes melt wires so quickly!"
+  },
+  {
+    "id": 7,
+    "difficulty": "TRICKY",
+    "section": "4.2",
+    "question": "An electric iron's cord stays cool while its inside element gets blazing hot, even though the SAME current flows through both. Why?",
+    "hint": "Compare the material and thickness of the supply cord versus the heating element.",
+    "options": [
+      "The cord is thick copper (very low resistance), while the element is nichrome (high resistance).",
+      "Current stops flowing inside the cord and only flows inside the iron.",
+      "Rubber insulation around the cord cools the electricity down.",
+      "The cord carries zero current once the iron warms up."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Nailed it! Same current, huge difference in resistance between thick copper and nichrome.",
+    "wrongFeedback": {
+      "1": "Wrong: In a closed circuit, the exact same current must travel through the supply cord to reach the heating element.",
+      "2": "Wrong: Insulation prevents shocks and short circuits; it doesn't cool electricity.",
+      "3": "Wrong: If current dropped to zero, the iron would immediately start cooling down."
+    },
+    "deepDive": "Since H = I²Rt and the cord and element are in series (same I and same t), heat depends directly on R. Thick copper wire has tiny resistance so it wastes almost no heat, while the thin nichrome element has high resistance so nearly all heat concentrates inside the iron."
+  },
+  {
+    "id": 8,
+    "difficulty": "APPLIED",
+    "section": "4.2",
+    "question": "After our Level 1 electromagnet crane collects tonnes of scrap steel, how does a steel recycling factory melt it using Chapter 4's heating effect?",
+    "hint": "Think of the heavy-duty industrial heating device mentioned on NCERT page 54.",
+    "options": [
+      "By passing high current through a specially designed high-temperature electric furnace.",
+      "By wrapping the scrap steel in damp lemon peels.",
+      "By placing a magnetic compass next to the scrap pile.",
+      "By cooling the steel with thick copper cables."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Right! Electric furnaces use electrical energy to reach steel-melting temperatures.",
+    "wrongFeedback": {
+      "1": "Wrong: Lemon cells produce tiny currents (barely enough for an LED), nowhere near melting steel.",
+      "2": "Wrong: A compass only detects magnetic fields; it cannot melt metal.",
+      "3": "Wrong: Copper cables carry current without heating much; melting requires a specialized furnace."
+    },
+    "deepDive": "NCERT notes that the heating effect isn't limited to household appliances—steel plants use powerful electric furnaces to convert electrical energy into extreme heat to melt and recycle scrap iron and steel."
+  },
+  {
+    "id": 9,
+    "difficulty": "HARD",
+    "section": "4.2",
+    "question": "A workshop socket is rated for 15 A maximum. You plug in a Room Heater (8 A), Kettle (7 A), and Electric Iron (6 A) into that SAME socket. What happens and why?",
+    "hint": "Add the three currents together and compare the total to 15 A.",
+    "options": [
+      "Total current hits 21 A (above 15 A), causing severe overheating that can melt the plug or trip the MCB.",
+      "Nothing happens—the socket politely limits each appliance to 5 A automatically.",
+      "Only the room heater works while the kettle and iron turn into magnets.",
+      "The excess current disappears harmlessly into the wall."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Safety pro! 8 + 7 + 6 = 21 A overloads the 15 A circuit, risking melted plugs and fire.",
+    "wrongFeedback": {
+      "1": "Wrong: Standard sockets don't throttle current—appliances draw their full combined 21 A until the wire overheats or a breaker trips.",
+      "2": "Wrong: Heating appliances don't turn into magnets on overload; the real hazard is dangerous heat.",
+      "3": "Wrong: Current doesn't vanish; excessive current turns into intense I²Rt heat inside the cord and plug."
+    },
+    "deepDive": "All three appliances pull current in parallel from one 15 A socket, pushing 21 A through a wire only rated for 15 A. Because heat scales with I², the cord and plastic plug rapidly overheat, risking insulation melt or fire unless a fuse/MCB interrupts the circuit."
+  },
+  {
+    "id": 10,
+    "difficulty": "BOSS",
+    "section": "4.2",
+    "question": "You're engineering a safe, fast-boiling immersion water heater for a hostel. Which combination of parts is best?",
+    "hint": "Put high resistance ONLY where you want heat, low resistance in the cord, and protect against overload.",
+    "options": [
+      "Thin long nichrome heating coil + thick insulated copper supply cord + properly rated plug & MCB.",
+      "Thick copper heating coil + thin nichrome supply cord + unrated plastic splitter.",
+      "Bare copper heating coil + thin uninsulated supply wire with no fuse.",
+      "Plastic heating coil + thick copper cord plugged into an overloaded 25 A strip."
+    ],
+    "correctIndex": 0,
+    "correctFeedback": "Master engineer! Heat stays in the nichrome coil, the copper cord stays cool, and the MCB protects the user.",
+    "wrongFeedback": {
+      "1": "Wrong: That's completely backward! A thin nichrome cord would overheat in your hand while the copper coil barely warmed the water.",
+      "2": "Wrong: Copper won't heat well, bare/uninsulated wires cause shocks/short circuits, and skipping a fuse removes fire protection.",
+      "3": "Wrong: Plastic is an insulator (blocks current completely), and overloading the strip creates a fire hazard."
+    },
+    "deepDive": "Smart thermal-electrical design separates roles: high-resistance nichrome concentrates Joule heating inside the sealed immersion rod (transferring heat to water via conduction and convection), low-resistance thick copper delivers current safely without heating the cord, and a rated plug + MCB prevents overload fires."
+  }
+]

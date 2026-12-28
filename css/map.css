@@ -206,11 +206,11 @@
   object-fit: contain;
 }
 
-.map-play-ribbon {
+.map-play-ribbon,
+.map-review-ribbon {
   position: absolute;
   top: 95px;
   padding: 6px 20px;
-  background: #FF7A00;
   color: #FFFFFF;
   font-size: 18px;
   font-weight: 900;
@@ -218,8 +218,16 @@
   border: 3px solid #111827;
   border-radius: 999px;
   box-shadow: 3px 3px 0 #111827;
-  animation: ribbonPulse 1.1s ease-in-out infinite;
   z-index: 5;
+}
+
+.map-play-ribbon {
+  background: #FF7A00;
+  animation: ribbonPulse 1.1s ease-in-out infinite;
+}
+
+.map-review-ribbon {
+  background: #0284c7;
 }
 
 @keyframes ribbonPulse {

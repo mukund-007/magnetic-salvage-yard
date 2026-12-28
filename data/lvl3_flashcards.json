@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "section": "4.3 Voltaic Cell",
+    "front": "What 2 ingredients are required to make a simple galvanic (voltaic) cell?",
+    "back": "Two DIFFERENT conducting metals (electrodes) dipped in an ionic conducting liquid or paste (electrolyte).",
+    "keywords": ["Different metals", "Electrolyte"]
+  },
+  {
+    "id": 2,
+    "section": "4.3 Identical Metals",
+    "front": "Why does placing two identical copper strips in lemon juice give 0.00 V?",
+    "back": "Both strips have the exact same chemical reactivity, so there is zero potential difference to push electrons.",
+    "keywords": ["0.00 V", "Potential difference"]
+  },
+  {
+    "id": 3,
+    "section": "4.3 Series Cells",
+    "front": "How do you connect cells in series to increase total voltage?",
+    "back": "Connect the positive (+) terminal of one cell to the negative (-) terminal of the next so their voltages add up.",
+    "keywords": ["Series aiding", "+ to -"]
+  },
+  {
+    "id": 4,
+    "section": "4.3 LED Polarity",
+    "front": "Why won't an LED light up if connected backward?",
+    "back": "An LED is a one-way diode—its longer leg (+) must connect toward the positive terminal and shorter leg (-) toward negative.",
+    "keywords": ["Diode", "Long leg (+)"]
+  },
+  {
+    "id": 5,
+    "section": "4.3 Dry Cell Anatomy",
+    "front": "What are the positive terminal, negative terminal, and electrolyte in a zinc-carbon dry cell?",
+    "back": "Carbon rod with metal cap (+), zinc metal casing (-), and a moist chemical paste inside (no spilling liquid).",
+    "keywords": ["Carbon (+)", "Zinc (-)", "Paste"]
+  },
+  {
+    "id": 6,
+    "section": "4.3 Internal Resistance",
+    "front": "Why can a 2.7 V lemon cell stack light an LED but fail to spin a DC motor?",
+    "back": "Lemon cells have very high internal resistance—they can supply tiny currents (~2 mA), not the heavy current a motor demands.",
+    "keywords": ["Internal resistance", "Current"]
+  },
+  {
+    "id": 7,
+    "section": "4.3 Rechargeable Cells",
+    "front": "How is a secondary (rechargeable) Li-ion battery different from a primary dry cell?",
+    "back": "A rechargeable cell's chemical reaction is reversible using a charger; a primary dry cell's reaction is one-way and single-use.",
+    "keywords": ["Secondary cell", "Reversible"]
+  },
+  {
+    "id": 8,
+    "section": "4.3 Battery Safety",
+    "front": "Why must dead dry cells NEVER be recharged or thrown in regular trash?",
+    "back": "Charging primary cells causes gas buildup and leakage; spent batteries contain toxic chemicals and must go to E-Waste recycling.",
+    "keywords": ["Safety", "E-Waste"]
+  }
+]
